@@ -1,0 +1,8 @@
+{
+  "java.project.referencedLibraries": [
+    "C:/javafx-sdk-21/lib/*.jar",
+    "lib/sqlite-jdbc-3.45.1.0.jar"
+  ],
+  "java.project.sourcePaths": ["src"],
+  "java.project.outputPath": "out"
+}
